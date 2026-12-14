@@ -139,6 +139,12 @@ class ProduitEnStock(Produit):
     def stock(self) -> int:
         return self._stock
 
+    @stock.setter
+    def stock(self, valeur: int) -> None:
+        if isinstance(valeur, bool) or not isinstance(valeur, int) or valeur < 0:
+            raise ValueError("Le stock doit être un entier positif ou nul")
+        self._stock = valeur
+
     @property
     def poids_kg(self) -> Decimal:
         return self._poids_kg
