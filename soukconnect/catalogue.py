@@ -57,5 +57,3 @@ class Catalogue:
 
     def __iter__(self) -> Iterator[Produit]:
         return iter(self._par_sku.values())
-
-

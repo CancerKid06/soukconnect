@@ -159,5 +159,3 @@ def test_index_par_cooperative():
     catalogue.retirer("ARG-250")
     assert len(catalogue) == 2
     assert [p.sku for p in catalogue.par_cooperative(mogador.nom)] == ["ARG-310"]
-
-
