@@ -4,7 +4,6 @@
 from __future__ import annotations
 
 
-
 class PileVideError(Exception):
 
     """On a demandé le sommet d'une pile vide."""

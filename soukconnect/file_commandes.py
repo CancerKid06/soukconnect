@@ -3,14 +3,10 @@
 
 from __future__ import annotations
 
-
 from collections import deque
-
 from collections.abc import Iterator
 
-
 from soukconnect.commande import Commande, StatutCommande
-
 
 
 class FileVideError(Exception):
