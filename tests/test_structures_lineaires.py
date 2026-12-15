@@ -7,10 +7,10 @@ from soukconnect.catalogue import Catalogue, ProduitIntrouvable
 from soukconnect.client import Client
 from soukconnect.commande import Commande
 from soukconnect.cooperative import Cooperative
-from soukconnect.file_commandes import FileChainee, FileCommandes, FileVide
+from soukconnect.file_commandes import FileChainee, FileCommandes, FileVideError
 from soukconnect.paiement import PaiementLivraison
 from soukconnect.panier import Panier
-from soukconnect.pile import Pile, PileVide
+from soukconnect.pile import Pile, PileVideError
 from soukconnect.produit import ProduitEnStock
 
 YOUSSEF = Client("Youssef Alaoui", "youssef@example.ma", "Casablanca")
@@ -37,7 +37,7 @@ def test_pile_lifo():
 
 
 def test_depiler_une_pile_vide():
-    with pytest.raises(PileVide):
+    with pytest.raises(PileVideError):
         Pile().depiler()
 
 
@@ -62,7 +62,7 @@ def test_file_chainee_se_vide_proprement():
 
 
 def test_defiler_une_file_vide():
-    with pytest.raises(FileVide):
+    with pytest.raises(FileVideError):
         FileChainee().defiler()
 
 
@@ -159,3 +159,5 @@ def test_index_par_cooperative():
     catalogue.retirer("ARG-250")
     assert len(catalogue) == 2
     assert [p.sku for p in catalogue.par_cooperative(mogador.nom)] == ["ARG-310"]
+
+

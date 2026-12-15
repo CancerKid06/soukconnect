@@ -5,11 +5,11 @@ from __future__ import annotations
 from collections import defaultdict
 from collections.abc import Iterator
 
-from soukconnect.exceptions import ErreurSoukConnect
+from soukconnect.exceptions import SoukConnectError
 from soukconnect.produit import Produit
 
 
-class ProduitIntrouvable(ErreurSoukConnect):
+class ProduitIntrouvable(SoukConnectError):
     """Aucun produit ne porte cette référence."""
 
 
@@ -57,3 +57,5 @@ class Catalogue:
 
     def __iter__(self) -> Iterator[Produit]:
         return iter(self._par_sku.values())
+
+
