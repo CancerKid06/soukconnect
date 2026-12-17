@@ -49,4 +49,7 @@ IA.md          journal d'utilisation de l'IA
 - [ ] TP7 · Travail collaboratif
 - [ ] TP8 · API web et volet IA
 
+## Fonctionnalités
+- US-34 · Liste de favoris (50 produits au plus)
+
 ![SonarQube dashboard](image.png)
