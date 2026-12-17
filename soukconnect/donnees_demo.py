@@ -87,9 +87,7 @@ def creer_catalogue_demo() -> ServiceCatalogue:
 
     produits = [
         (
-            ProduitEnStock(
-                "ARG-260", "Savon naturel à l'argan", Decimal("119.00"), 18, mogador
-            ),
+            ProduitEnStock("ARG-260", "Savon naturel à l'argan", Decimal("119.00"), 18, mogador),
             huiles,
         ),
         (
@@ -149,9 +147,7 @@ def creer_catalogue_demo() -> ServiceCatalogue:
             poterie,
         ),
         (
-            ProduitEnStock(
-                "CUI-07", "Babouches en cuir", Decimal("180.00"), 10, artisanat
-            ),
+            ProduitEnStock("CUI-07", "Babouches en cuir", Decimal("180.00"), 10, artisanat),
             cuir,
         ),
         (
@@ -177,9 +173,7 @@ def creer_catalogue_demo() -> ServiceCatalogue:
             tapis,
         ),
         (
-            ProduitNumerique(
-                "ATL-02", "Atelier de poterie avancé", Decimal("480.00"), artisanat
-            ),
+            ProduitNumerique("ATL-02", "Atelier de poterie avancé", Decimal("480.00"), artisanat),
             ateliers,
         ),
     ]
