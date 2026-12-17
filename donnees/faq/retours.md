@@ -1,0 +1,2 @@
+## Retours
+Pour retourner un article, consultez les conditions de retour indiquées sur sa fiche et contactez la coopérative depuis cette fiche. Vérifiez les conditions avant de retourner un tapis ou tout autre article.
