@@ -1,8 +1,8 @@
 """Fonctions utilitaires partagées par tout le projet."""
 
-from decimal import ROUND_HALF_UP, Decimal
 import re
 import unicodedata
+from decimal import ROUND_HALF_UP, Decimal
 
 CENTIME = Decimal("0.01")
 

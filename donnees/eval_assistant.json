@@ -1,0 +1,30 @@
+[
+  {
+    "question": "Puis-je payer en espèces ?",
+    "source": "paiement.md › Paiement"
+  },
+  {
+    "question": "Quels moyens de paiement sont acceptés ?",
+    "source": "paiement.md › Paiement"
+  },
+  {
+    "question": "Quels sont les délais de livraison ?",
+    "source": "livraison.md › Livraison"
+  },
+  {
+    "question": "Combien coûte la livraison ?",
+    "source": "livraison.md › Livraison"
+  },
+  {
+    "question": "Comment retourner un article ?",
+    "source": "retours.md › Retours"
+  },
+  {
+    "question": "Puis-je retourner un tapis ?",
+    "source": "retours.md › Retours"
+  },
+  {
+    "question": "Comment sont choisies les coopératives ?",
+    "source": "cooperatives.md › Coopératives"
+  }
+]
